@@ -1,0 +1,110 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #778899; /* lightslategrey */
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: #1a2a40; /* deep navy */
+  padding: 25px;
+  text-align: center;
+}
+
+header h1 {
+  font-weight: 800;
+  font-size: 2.5em;
+  color: #ffffff;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+header p {
+  color: #f1c40f; /* gold accent */
+  font-weight: 500;
+  margin-top: 8px;
+}
+
+/* Navigation */
+nav {
+  background: #243b55;
+  display: flex;
+  justify-content: center;
+  padding: 12px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav a {
+  color: #f4f6f9;
+  text-decoration: none;
+  margin: 0 18px;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #f1c40f;
+}
+
+/* Section */
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  margin-bottom: 10px;
+  color: #1a2a40;
+  font-weight: 700;
+}
+
+/* Box styling with hover animation */
+.box {
+  background: #d3d3d3; /* light gray */
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+  margin-top: 20px;
+  border-left: 5px solid #f1c40f;
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Arrow effect */
+.box::after {
+  content: "➔";
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%) translateX(-10px);
+  opacity: 0;
+  color: #1a2a40;
+  font-size: 1.2em;
+  transition: all 0.3s ease;
+}
+
+.box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.box:hover::after {
+  transform: translateY(-50%) translateX(0);
+  opacity: 1;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #1a2a40;
+  color: white;
+  margin-top: 30px;
+}
